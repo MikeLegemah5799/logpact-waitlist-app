@@ -6,7 +6,7 @@ import { getWaitlistCount } from "@/lib/appwrite";
  * simple constant rather than something stored in Appwrite, since it's a
  * business decision, not user data.
  */
-const TOTAL_BETA_CAPACITY = 500;
+const TOTAL_BETA_CAPACITY = 50;
 
 export async function Header() {
   let slotsLeft: number | null = null;
