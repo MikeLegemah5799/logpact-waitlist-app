@@ -124,7 +124,7 @@ export function WaitlistCard() {
                 </span>
               ))}
             </div>
-            <span className="text-xs text-text-muted">340+ already on the list. No spam, ever</span>
+            <span className="text-xs text-text-muted">30+ already on the list. No spam, ever</span>
           </div>
         </form>
       ) : (
