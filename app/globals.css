@@ -1,0 +1,54 @@
+@import "tailwindcss";
+
+@theme {
+  --font-sans: "Inter", ui-sans-serif, system-ui, sans-serif;
+
+  --color-ink: #0f1626;
+  --color-text-secondary: #56585c;
+  --color-text-muted: #9a9d9f;
+  --color-surface: #f7f6f2;
+  --color-surface-border: #e7e5df;
+
+  --color-brand-primary: #f34213;
+  --color-brand-primary-dark: #d9380f;
+
+  --color-tint-orange-bg: #fdece7;
+  --color-tint-orange-text: #c1360f;
+  --color-tint-green-bg: #e3f3ed;
+  --color-tint-green: #1f9e75;
+  --color-tint-violet: #5648c4;
+}
+
+body {
+  background-color: var(--color-surface);
+  color: var(--color-ink);
+}
+
+/* Idle pulse used behind the email input */
+@keyframes idle-pulse {
+  0%,
+  100% {
+    opacity: 0;
+  }
+  50% {
+    opacity: 0.3;
+  }
+}
+.animate-idle-pulse {
+  animation: idle-pulse 2.6s ease-in-out infinite;
+}
+
+/* Expanding ring pulse used on the capacity badge dot */
+@keyframes pulse-ring {
+  0% {
+    transform: scale(0.6);
+    opacity: 0.9;
+  }
+  100% {
+    transform: scale(2.2);
+    opacity: 0;
+  }
+}
+.animate-pulse-ring {
+  animation: pulse-ring 2s ease-out infinite;
+}
